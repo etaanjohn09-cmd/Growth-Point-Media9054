@@ -1,5 +1,5 @@
 Markdown
-# VisionPoint Studio
+# Growth Point Media9054
 
 A curated career board and direct job application portal for discovering open roles, saving favorites, publishing team openings, and managing applications.
 
