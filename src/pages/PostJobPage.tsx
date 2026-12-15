@@ -90,7 +90,7 @@ export function PostJobPage() {
         <div className="bg-white border border-neutral-200 rounded-xl p-8 sm:p-12">
           <p className="text-sm font-medium text-blue-700">For Organizations &amp; Hiring Teams</p>
           <h1 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-neutral-950 text-balance">
-            Publish a role on VisionPoint Studio.
+            Publish a role on Growth Point Media9054.
           </h1>
           <p className="mt-4 text-base text-neutral-600 leading-relaxed max-w-2xl">
             Any organization, startup, studio, or independent team can post open positions directly to our job board, manage live status, and review incoming candidate applications in one place.
@@ -233,7 +233,7 @@ export function PostJobPage() {
                 You haven&apos;t posted any roles yet
               </h2>
               <p className="mt-1.5 text-sm text-neutral-600 max-w-md mx-auto">
-                Publish your first opening to start receiving direct applications from candidates on VisionPoint Studio.
+                Publish your first opening to start receiving direct applications from candidates on Growth Point Media9054.
               </p>
               <button
                 type="button"

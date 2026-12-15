@@ -8,55 +8,55 @@ interface RouteSeoMeta {
 }
 
 const DEFAULT_META: RouteSeoMeta = {
-  title: 'VisionPoint Studio — Curated Career Board & Open Roles',
+  title: 'Growth Point Media9054 — Curated Career Board & Open Roles',
   description:
-    'Browse transparent open roles, save favorites, apply directly, or publish job openings for your organization on VisionPoint Studio.',
+    'Browse transparent open roles, save favorites, apply directly, or publish job openings for your organization on Growth Point Media9054.',
 };
 
 const ROUTE_META: Record<string, RouteSeoMeta> = {
   '/': DEFAULT_META,
   '/jobs': {
-    title: 'Open Positions — VisionPoint Studio',
+    title: 'Open Positions — Growth Point Media9054',
     description:
-      'Search and filter active roles across engineering, design, product, operations, marketing, and finance on VisionPoint Studio.',
+      'Search and filter active roles across engineering, design, product, operations, marketing, and finance on Growth Point Media9054.',
   },
   '/post-job': {
-    title: 'Post a Job — VisionPoint Studio',
+    title: 'Post a Job — Growth Point Media9054',
     description:
-      'Publish open roles for your organization, manage listing status, and review candidate applications directly on VisionPoint Studio.',
+      'Publish open roles for your organization, manage listing status, and review candidate applications directly on Growth Point Media9054.',
   },
   '/about': {
-    title: 'About VisionPoint Studio — Open Career Network',
+    title: 'About Growth Point Media9054 — Open Career Network',
     description:
-      'Learn how VisionPoint Studio connects thoughtful talent with organizations through transparent compensation and direct applications.',
+      'Learn how Growth Point Media9054 connects thoughtful talent with organizations through transparent compensation and direct applications.',
   },
   '/contact': {
-    title: 'Contact Hiring Desk — VisionPoint Studio',
+    title: 'Contact Hiring Desk — Growth Point Media9054',
     description:
-      'Get in touch with the VisionPoint Studio hiring desk for questions about open roles, applications, or accommodations.',
+      'Get in touch with the Growth Point Media9054 hiring desk for questions about open roles, applications, or accommodations.',
   },
   '/login': {
-    title: 'Sign In — VisionPoint Studio',
+    title: 'Sign In — Growth Point Media9054',
     description: 'Sign in with Google to save roles, apply, and manage job postings.',
     noindex: true,
   },
   '/register': {
-    title: 'Create Account — VisionPoint Studio',
-    description: 'Register with Google as a job seeker or organization on VisionPoint Studio.',
+    title: 'Create Account — Growth Point Media9054',
+    description: 'Register with Google as a job seeker or organization on Growth Point Media9054.',
     noindex: true,
   },
   '/profile': {
-    title: 'My Profile — VisionPoint Studio',
+    title: 'My Profile — Growth Point Media9054',
     description: 'Manage your profile, saved roles, and submitted job applications.',
     noindex: true,
   },
   '/saved-jobs': {
-    title: 'Saved Jobs — VisionPoint Studio',
-    description: 'Review your bookmarked open positions on VisionPoint Studio.',
+    title: 'Saved Jobs — Growth Point Media9054',
+    description: 'Review your bookmarked open positions on Growth Point Media9054.',
     noindex: true,
   },
   '/admin': {
-    title: 'Admin Console — VisionPoint Studio',
+    title: 'Admin Console — Growth Point Media9054',
     description: 'Platform moderation and job management console.',
     noindex: true,
   },
@@ -80,9 +80,9 @@ export function SeoHead() {
       ROUTE_META[pathname] ||
       (pathname.startsWith('/jobs/')
         ? {
-            title: 'Role Details — VisionPoint Studio',
+            title: 'Role Details — Growth Point Media9054',
             description:
-              'Inspect full role requirements, compensation range, and apply directly on VisionPoint Studio.',
+              'Inspect full role requirements, compensation range, and apply directly on Growth Point Media9054.',
           }
         : DEFAULT_META);
 

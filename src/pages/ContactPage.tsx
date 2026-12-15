@@ -83,7 +83,7 @@ export function ContactPage() {
           <div className="h-64 sm:h-72 rounded-xl overflow-hidden border border-neutral-200 bg-neutral-100">
             <img
               src="/src/assets/images/contact_office_lobby_1797074578206.jpg"
-              alt="VisionPoint Studio reception lounge with travertine stone counter and warm oak paneling"
+              alt="Growth Point Media9054 reception lounge with travertine stone counter and warm oak paneling"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
             />
@@ -95,10 +95,10 @@ export function ContactPage() {
               <div>
                 <p className="text-xs font-medium text-neutral-500">Direct Email</p>
                 <a
-                  href="mailto:hello@visionpointstudio.com"
+                  href="mailto:hello@growthpointmedia.com"
                   className="text-sm font-medium text-neutral-900 hover:text-blue-700"
                 >
-                  hello@visionpointstudio.com
+                  hello@growthpointmedia.com
                 </a>
               </div>
             </div>
@@ -147,10 +147,10 @@ export function ContactPage() {
               <div className="p-4 bg-neutral-50 border border-neutral-200 rounded-lg text-sm text-neutral-700 leading-relaxed">
                 Please sign in with Google to send a verified message directly through our portal, or email us at{' '}
                 <a
-                  href="mailto:hello@visionpointstudio.com"
+                  href="mailto:hello@growthpointmedia.com"
                   className="text-blue-700 underline underline-offset-2"
                 >
-                  hello@visionpointstudio.com
+                  hello@growthpointmedia.com
                 </a>
                 .
               </div>

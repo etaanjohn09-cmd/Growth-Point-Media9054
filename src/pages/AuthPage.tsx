@@ -51,11 +51,11 @@ export function AuthPage({ mode }: { mode: 'login' | 'register' }) {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <div className="max-w-md mx-auto bg-white border border-neutral-200 rounded-xl p-8">
         <h1 className="font-display text-2xl font-bold tracking-tight text-neutral-950">
-          {mode === 'register' ? 'Create Your Account' : 'Sign In to VisionPoint Studio'}
+          {mode === 'register' ? 'Create Your Account' : 'Sign In to Growth Point Media9054'}
         </h1>
         <p className="mt-2 text-sm text-neutral-600 leading-relaxed">
           {mode === 'register'
-            ? 'Join with Google as a job seeker or as an organization hiring on VisionPoint Studio.'
+            ? 'Join with Google as a job seeker or as an organization hiring on Growth Point Media9054.'
             : 'Sign in with Google to browse and save roles, apply, or post and manage openings for your organization.'}
         </p>
 
@@ -150,7 +150,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'register' }) {
             </>
           ) : (
             <>
-              <span>New to VisionPoint Studio?</span>
+              <span>New to Growth Point Media9054?</span>
               <Link to="/register" className="font-medium text-blue-700 hover:text-blue-800">
                 Create Account
               </Link>

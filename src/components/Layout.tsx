@@ -27,7 +27,7 @@ export function Layout() {
             to="/"
             className="font-display text-xl font-bold tracking-tight text-neutral-950 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
           >
-            VisionPoint Studio
+            Growth Point Media9054
           </Link>
 
           {/* Zone 2: 5 Single-Line Text Navigation Links */}
@@ -160,7 +160,7 @@ export function Layout() {
                 to="/"
                 className="font-display text-lg font-bold tracking-tight text-neutral-950"
               >
-                VisionPoint Studio
+                Growth Point Media9054
               </Link>
               <p className="mt-3 text-sm text-neutral-600 max-w-md leading-relaxed">
                 An open, direct career board for organizations and candidates. Browse open roles, save favorites, publish team openings, and review applications without clutter.
@@ -243,7 +243,7 @@ export function Layout() {
           </div>
 
           <div className="mt-10 pt-6 border-t border-neutral-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-neutral-500">
-            <p>© {new Date().getFullYear()} VisionPoint Studio. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Growth Point Media9054. All rights reserved.</p>
             <p>Open Career Network · London &amp; Remote</p>
           </div>
         </div>

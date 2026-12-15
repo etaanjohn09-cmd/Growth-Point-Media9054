@@ -50,7 +50,7 @@ export function JobDetailPage() {
 
   useEffect(() => {
     if (!job) return;
-    const roleTitle = `${job.title} at ${job.company} — VisionPoint Studio`;
+    const roleTitle = `${job.title} at ${job.company} — Growth Point Media9054`;
     document.title = roleTitle;
 
     const descMeta = document.head.querySelector('meta[name="description"]');

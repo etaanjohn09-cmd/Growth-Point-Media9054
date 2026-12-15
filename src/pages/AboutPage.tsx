@@ -7,12 +7,12 @@ export function AboutPage() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-16">
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
         <div className="lg:col-span-6 flex flex-col justify-center">
-          <p className="text-sm font-medium text-blue-700">About VisionPoint Studio</p>
+          <p className="text-sm font-medium text-blue-700">About Growth Point Media9054</p>
           <h1 className="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-neutral-950 text-balance">
             An open, direct hiring platform built for organizations and thoughtful candidates.
           </h1>
           <p className="mt-5 text-base text-neutral-600 leading-relaxed">
-            Most career sites bury real opportunities under sponsored clutter, expired links, and opaque screening filters. VisionPoint Studio gives organizations and independent teams a calm, structured place to publish open roles—and gives job seekers transparent details on every posting.
+            Most career sites bury real opportunities under sponsored clutter, expired links, and opaque screening filters. Growth Point Media9054 gives organizations and independent teams a calm, structured place to publish open roles—and gives job seekers transparent details on every posting.
           </p>
           <p className="mt-4 text-base text-neutral-600 leading-relaxed">
             Whether you are looking for your next role or hiring for your own organization, every listing includes clear compensation bands, work arrangements, and direct application tracking.
@@ -38,7 +38,7 @@ export function AboutPage() {
           <div className="h-72 sm:h-96 lg:h-full rounded-xl overflow-hidden border border-neutral-200 bg-neutral-100">
             <img
               src="/src/assets/images/about_team_collaboration_1797074577827.jpg"
-              alt="VisionPoint Studio product designers and engineers collaborating over plans in a sunlit studio"
+              alt="Growth Point Media9054 product designers and engineers collaborating over plans in a sunlit studio"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
             />

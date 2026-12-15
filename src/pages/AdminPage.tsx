@@ -647,7 +647,7 @@ export function AdminPage() {
       <JobFormModal
         open={modalOpen}
         editingJob={editingJob}
-        defaultCompany="VisionPoint Studio"
+        defaultCompany="Growth Point Media9054"
         isAdmin={true}
         onClose={() => setModalOpen(false)}
         onSave={handleSaveJob}

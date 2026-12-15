@@ -55,7 +55,7 @@ export function PWAInstallButton({
                 id="pwa-install-title"
                 className="font-display text-lg font-semibold text-neutral-950"
               >
-                Install VisionPoint Studio
+                Install Growth Point Media9054
               </h3>
               <button
                 type="button"
@@ -110,7 +110,7 @@ export function PWAInstallButton({
                     <p className="text-xs sm:text-sm text-neutral-600">
                       Open the app in a full tab, then click the <strong>Install</strong> icon in
                       the right side of the address bar—or open the browser menu (⋮) and choose{' '}
-                      <strong>Install VisionPoint Studio</strong>.
+                      <strong>Install Growth Point Media9054</strong>.
                     </p>
                   </div>
                   <div className="space-y-1 pt-2 border-t border-neutral-100">

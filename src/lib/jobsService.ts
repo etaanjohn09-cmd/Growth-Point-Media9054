@@ -532,7 +532,7 @@ export async function seedStarterJobsAdmin(adminUid: string): Promise<number> {
   const starterJobs: JobFormData[] = [
     {
       title: 'Senior Frontend Systems Engineer',
-      company: 'VisionPoint Studio',
+      company: 'Growth Point Media9054',
       department: 'Engineering',
       location: 'London, UK',
       workModel: 'Hybrid',
@@ -634,7 +634,7 @@ export async function seedStarterJobsAdmin(adminUid: string): Promise<number> {
     },
     {
       title: 'People & Talent Operations Lead',
-      company: 'VisionPoint Studio',
+      company: 'Growth Point Media9054',
       department: 'Operations',
       location: 'London, UK',
       workModel: 'On-site',

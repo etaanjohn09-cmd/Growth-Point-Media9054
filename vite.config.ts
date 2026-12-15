@@ -15,8 +15,8 @@ export default defineConfig(() => {
         includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
         manifest: {
           id: '/',
-          name: 'VisionPoint Studio',
-          short_name: 'VisionPoint',
+          name: 'Growth Point Media9054',
+          short_name: 'GrowthPoint',
           description:
             'A curated career board and direct job application portal for discovering open roles, posting jobs, and managing applications.',
           theme_color: '#1D4ED8',

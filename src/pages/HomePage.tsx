@@ -42,7 +42,7 @@ export function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 flex flex-col justify-center">
               <p className="text-sm font-medium text-blue-700">
-                VisionPoint Studio Career Network
+                Growth Point Media9054 Career Network
               </p>
               <h1 className="mt-3 font-display font-bold tracking-tight text-neutral-950 text-[clamp(2.25rem,4vw,3.5rem)] leading-[1.08] text-balance">
                 Connect thoughtful talent with organizations building real work.
@@ -72,7 +72,7 @@ export function HomePage() {
               <div className="relative h-64 sm:h-80 lg:h-full min-h-[320px] rounded-xl overflow-hidden border border-neutral-200 bg-neutral-100">
                 <img
                   src="/src/assets/images/hero_workspace_studio_1797074578025.jpg"
-                  alt="VisionPoint Studio workspace with natural light and collaborative timber worktable"
+                  alt="Growth Point Media9054 workspace with natural light and collaborative timber worktable"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
@@ -154,7 +154,7 @@ export function HomePage() {
               No open roles published yet
             </h3>
             <p className="mt-1 text-sm text-neutral-600 max-w-md mx-auto">
-              Be the first organization or hiring team to publish an opening on VisionPoint Studio.
+              Be the first organization or hiring team to publish an opening on Growth Point Media9054.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Link
