@@ -1,0 +1,381 @@
+{
+  "entities": {
+    "Job": {
+      "title": "Job",
+      "description": "A job opening published by an organization, employer, or site administrator.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 140,
+          "description": "Job title"
+        },
+        "company": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100,
+          "description": "Hiring organization or team name"
+        },
+        "department": {
+          "type": "string",
+          "enum": ["Engineering", "Design", "Product", "Operations", "Marketing", "Finance"],
+          "maxLength": 50,
+          "description": "Functional department"
+        },
+        "location": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100,
+          "description": "Primary city or region"
+        },
+        "workModel": {
+          "type": "string",
+          "enum": ["Remote", "Hybrid", "On-site"],
+          "maxLength": 20,
+          "description": "Work arrangement"
+        },
+        "employmentType": {
+          "type": "string",
+          "enum": ["Full-time", "Part-time", "Contract", "Internship"],
+          "maxLength": 20,
+          "description": "Employment commitment type"
+        },
+        "salaryRange": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60,
+          "description": "Compensation range text"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 400,
+          "description": "Short role overview for cards and headers"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 8000,
+          "description": "Full role description"
+        },
+        "requirements": {
+          "type": "array",
+          "description": "List of role qualifications (1 to 20 items)"
+        },
+        "benefits": {
+          "type": "array",
+          "description": "List of benefits offered (0 to 20 items)"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["open", "closed"],
+          "description": "Publication visibility status"
+        },
+        "featured": {
+          "type": "boolean",
+          "description": "Whether the role is highlighted on the Home page (admin-controlled)"
+        },
+        "createdBy": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128,
+          "description": "UID of the organization user or admin who created the listing"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
+        }
+      },
+      "required": [
+        "title",
+        "company",
+        "department",
+        "location",
+        "workModel",
+        "employmentType",
+        "salaryRange",
+        "summary",
+        "description",
+        "requirements",
+        "benefits",
+        "status",
+        "featured",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Registered user profile for job seekers and organizations/employers.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "email": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "headline": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "organizationName": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "location": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "portfolioUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "bio": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "role": {
+          "type": "string",
+          "enum": ["seeker", "employer"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "email",
+        "headline",
+        "organizationName",
+        "location",
+        "portfolioUrl",
+        "bio",
+        "role",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SavedJob": {
+      "title": "SavedJob",
+      "description": "Bookmarked job saved by a user.",
+      "type": "object",
+      "properties": {
+        "jobId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "userId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "jobTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "company": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "salaryRange": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "savedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "jobId",
+        "userId",
+        "jobTitle",
+        "company",
+        "location",
+        "salaryRange",
+        "savedAt"
+      ]
+    },
+    "Application": {
+      "title": "Application",
+      "description": "Job application submitted by a candidate for a specific open job.",
+      "type": "object",
+      "properties": {
+        "jobId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "jobOwnerUid": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "jobTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "company": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "applicantUid": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "applicantName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "applicantEmail": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 160
+        },
+        "portfolioUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "coverNote": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 4000
+        },
+        "status": {
+          "type": "string",
+          "enum": ["submitted", "reviewing", "shortlisted", "archived"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "jobId",
+        "jobOwnerUid",
+        "jobTitle",
+        "company",
+        "applicantUid",
+        "applicantName",
+        "applicantEmail",
+        "portfolioUrl",
+        "coverNote",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ContactMessage": {
+      "title": "ContactMessage",
+      "description": "Message sent via the Contact page by a signed-in visitor.",
+      "type": "object",
+      "properties": {
+        "senderUid": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "maxLength": 128
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "email": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 160
+        },
+        "subject": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "message": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 3000
+        },
+        "status": {
+          "type": "string",
+          "enum": ["new", "read"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "senderUid",
+        "name",
+        "email",
+        "subject",
+        "message",
+        "status",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/jobs/{jobId}": {
+      "schema": { "$ref": "#/entities/Job" },
+      "description": "Job listings published by organizations, employers, or site admins."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private seeker and employer profiles isolated to owner and admin."
+    },
+    "/users/{userId}/savedJobs/{jobId}": {
+      "schema": { "$ref": "#/entities/SavedJob" },
+      "description": "Saved/bookmarked jobs belonging to a specific user."
+    },
+    "/applications/{applicationId}": {
+      "schema": { "$ref": "#/entities/Application" },
+      "description": "Job applications submitted by verified candidates and scoped to applicant, job owner, and admin."
+    },
+    "/contactMessages/{messageId}": {
+      "schema": { "$ref": "#/entities/ContactMessage" },
+      "description": "Contact inquiries submitted by verified visitors."
+    }
+  }
+}

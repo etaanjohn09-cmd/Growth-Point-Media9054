@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /profile
+Disallow: /saved-jobs
+Disallow: /login
+Disallow: /register
+
+Sitemap: https://ais-pre-qv43deffboloj52qa364ig-669536301706.europe-west2.run.app/sitemap.xml

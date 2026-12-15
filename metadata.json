@@ -1,0 +1,8 @@
+{
+  "name": "VisionPoint Studio",
+  "description": "A curated career board and direct job application portal for discovering open roles, saving favorites, and managing postings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
