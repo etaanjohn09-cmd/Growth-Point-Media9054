@@ -95,19 +95,19 @@ export function ContactPage() {
               <div>
                 <p className="text-xs font-medium text-neutral-500">Direct Email</p>
                 <a
-                  href="mailto:hello@growthpointmedia.com"
+                  href="mailto:growthpointmedia9054@gmail.com"
                   className="text-sm font-medium text-neutral-900 hover:text-blue-700"
                 >
-                  hello@growthpointmedia.com
+                  growthpointmedia9054@gmail.com
                 </a>
               </div>
             </div>
             <div className="flex items-start gap-3 pt-4 border-t border-neutral-100">
               <MapPin className="w-4 h-4 text-neutral-500 mt-1 shrink-0" />
               <div>
-                <p className="text-xs font-medium text-neutral-500">Studio Address</p>
+                <p className="text-xs font-medium text-neutral-500">Address</p>
                 <p className="text-sm text-neutral-800">
-                  48 Redchurch Street, Shoreditch, London E2 7DP
+                  Kakuma Street, Turkana, Kenya
                 </p>
               </div>
             </div>
@@ -147,10 +147,10 @@ export function ContactPage() {
               <div className="p-4 bg-neutral-50 border border-neutral-200 rounded-lg text-sm text-neutral-700 leading-relaxed">
                 Please sign in with Google to send a verified message directly through our portal, or email us at{' '}
                 <a
-                  href="mailto:hello@growthpointmedia.com"
+                  href="mailto:growthpointmedia9054@gmail.com"
                   className="text-blue-700 underline underline-offset-2"
                 >
-                  hello@growthpointmedia.com
+                  growthpointmedia9054@gmail.com
                 </a>
                 .
               </div>
